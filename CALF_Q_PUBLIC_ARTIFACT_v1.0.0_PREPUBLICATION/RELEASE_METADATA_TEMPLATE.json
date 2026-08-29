@@ -1,0 +1,11 @@
+{
+  "artifact_title": "CALF-Q reproducibility artifact",
+  "version": "1.0.0",
+  "release_status": "PREPUBLICATION - repository URL and DOI not yet assigned",
+  "repository_url": "TO_BE_FILLED_AFTER_PUBLIC_RELEASE",
+  "doi": "TO_BE_FILLED_AFTER_ARCHIVAL_RELEASE",
+  "code_license": "MIT",
+  "data_documentation_license": "CC BY 4.0",
+  "manuscript_version": "CALF-Q v26 Round-2 revision",
+  "authors": "TO_BE_FILLED_BY_AUTHORS_BEFORE_PUBLICATION"
+}

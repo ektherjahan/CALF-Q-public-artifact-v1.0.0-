@@ -1,0 +1,10 @@
+{
+  "configuration": "m80_d3_n8_p0.03_rep0",
+  "generated_rows": 33,
+  "archived_rows": 33,
+  "compared_non_runtime_fields": 51,
+  "differing_fields": [],
+  "exact_match_all_non_runtime_fields": true,
+  "validation_date": "2026-08-28",
+  "note": "runtime_sec excluded because wall-clock runtime is environment-dependent"
+}

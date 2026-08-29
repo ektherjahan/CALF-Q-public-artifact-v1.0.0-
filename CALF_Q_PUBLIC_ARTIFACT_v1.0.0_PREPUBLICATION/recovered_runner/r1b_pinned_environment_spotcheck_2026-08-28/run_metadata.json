@@ -1,0 +1,64 @@
+{
+  "created_at_utc": "2026-08-28T08:48:58.080167+00:00",
+  "purpose": "fresh shared-observation audit; not historical frozen-run reproduction",
+  "preset": "full",
+  "preset_config": {
+    "m_values": [
+      80,
+      120,
+      180,
+      270,
+      405
+    ],
+    "latent_dims": [
+      3,
+      6
+    ],
+    "n_qubits": [
+      8,
+      12
+    ],
+    "p_values": [
+      0.03,
+      0.08
+    ],
+    "reps": 5,
+    "lowrank_budget_multipliers": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "entrywise_shots_per_pair": [
+      2,
+      4
+    ],
+    "calibration_fraction": 0.05,
+    "landmark_cap_fraction": 0.22,
+    "landmark_scale": 1.45,
+    "pilot_shots": 2,
+    "delta_calibration": 0.05,
+    "delta_evaluation": 0.05,
+    "uniform_probability_mix": 0.2,
+    "factorization_steps": 100,
+    "save_arrays": true,
+    "save_matrices": false
+  },
+  "base_seed": 20260725,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy_available": true,
+  "methods": [
+    "entrywise_uniform",
+    "uniform_nystrom",
+    "pilot_rls_nystrom",
+    "CALF-U",
+    "CALF-W",
+    "CALF-U-Certified"
+  ],
+  "shard_index": 0,
+  "num_shards": 1,
+  "elapsed_seconds": 12.983037619000243
+}

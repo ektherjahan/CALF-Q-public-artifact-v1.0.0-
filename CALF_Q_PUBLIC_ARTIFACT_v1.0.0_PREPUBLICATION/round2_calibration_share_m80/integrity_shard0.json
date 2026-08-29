@@ -1,0 +1,1507 @@
+{
+  "preset": "m80_cal0.40",
+  "started_at_utc": "2026-08-28T05:39:18.518448+00:00",
+  "base_seed": 20260725,
+  "shard_index": 0,
+  "num_shards": 2,
+  "checks": [
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep0_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep0_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep0_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep0_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep0_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep0_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep2_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep2_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep2_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep2_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep2_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep2_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep4_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep4_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep4_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep4_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep4_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.03_rep4_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep1_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep1_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep1_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep1_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep1_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep1_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep3_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep3_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep3_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep3_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep3_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n8_p0.08_rep3_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep0_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep0_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep0_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep0_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep0_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep0_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep2_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep2_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep2_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep2_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep2_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep2_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep4_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep4_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep4_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep4_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep4_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.03_rep4_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep1_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep1_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep1_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep1_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep1_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep1_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep3_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep3_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep3_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep3_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep3_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d3_n12_p0.08_rep3_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep0_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep0_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep0_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep0_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep0_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep0_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep2_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep2_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep2_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep2_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep2_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep2_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep4_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep4_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep4_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep4_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep4_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.03_rep4_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep1_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep1_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep1_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep1_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep1_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep1_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep3_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep3_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep3_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep3_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep3_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n8_p0.08_rep3_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep0_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep0_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep0_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep0_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep0_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep0_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep2_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep2_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep2_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep2_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep2_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep2_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep4_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep4_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep4_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep4_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep4_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.03_rep4_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep1_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep1_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep1_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep1_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep1_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep1_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep3_lowrank_x1",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": false,
+      "all_methods_within_budget": true,
+      "methods_present": []
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep3_quadratic_2pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep3_lowrank_x2",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep3_quadratic_4pp",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep3_lowrank_x4",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    },
+    {
+      "budget_id": "m80_d6_n12_p0.08_rep3_lowrank_x8",
+      "common_kernel": true,
+      "calf_u_w_shared_observations": true,
+      "all_methods_within_budget": true,
+      "methods_present": [
+        "CALF-U",
+        "CALF-U-Certified",
+        "CALF-W",
+        "entrywise_uniform",
+        "pilot_rls_nystrom",
+        "uniform_nystrom"
+      ]
+    }
+  ],
+  "completed_at_utc": "2026-08-28T05:44:52.142841+00:00",
+  "elapsed_seconds": 333.62439631700005,
+  "base_configs_completed": 20,
+  "rows": 550,
+  "all_common_kernel_checks_pass": true,
+  "all_calf_shared_checks_pass": true,
+  "all_budget_checks_pass": true,
+  "raw_results_sha256": "4809257c46275e2acc848e321529ce835f21d983f86113776b5f376eecba837c"
+}

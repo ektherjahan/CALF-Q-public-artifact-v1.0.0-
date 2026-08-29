@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "base_seed": 20260725,
+  "matrix_size": 80,
+  "calibration_share": 0.4,
+  "nominal_budget_reference_share": 0.05,
+  "note": "Same v25 nominal total budgets are preserved; only calibration/evaluation split is changed."
+}

@@ -1,0 +1,9 @@
+{
+  "all_pass": true,
+  "manifest_files_checked": 74,
+  "raw_rows": 6660,
+  "calibration_rows": 1200,
+  "required_raw_columns_present": true,
+  "spotcheck_exact": true,
+  "errors": []
+}

@@ -1,0 +1,101 @@
+
+\subsection{Certificate budget-scaling diagnostic}
+\label{sec:certificate-budget-scaling}
+
+The $0/1200$ operational completion rate does not contradict
+\cref{thm:active-certified}: the theorem is valid under its stated pilot,
+sampling, and entry-certificate hypotheses, whereas the frozen audit does not
+satisfy those hypotheses at the tested acquisition scales. We quantify this
+gap using the archived certified diagnostics rather than treating abstention as
+an unexplained failure.
+
+For every audited method-budget run, let $c_{\rm aud}$ be the number of
+landmarks drawn by the frozen acquisition rule and let
+\[
+ c_{\rm req}
+ =
+ \left\lceil
+ \frac{8r}{\widehat\beta}
+ \log\!\frac{2r}{\delta_{\rm samp}}
+ \right\rceil
+\]
+be the stored landmark count required by \cref{thm:active-certified}, using the
+realized audit value $\widehat\beta=\min_i r\widehat p_i/\ell_i$. The frozen
+audit keeps $c_{\rm aud}$ fixed across all six nominal budgets for each of the
+200 base configurations. Consequently, multiplying only the shot count while
+leaving the acquisition rule unchanged cannot repair a landmark-count failure.
+Indeed, $c_{\rm aud}<c_{\rm req}$ in all 1,200 runs, so there is no finite
+shot-only multiplier $\kappa$ that makes the complete theorem fire under the
+unchanged frozen acquisition rule.
+
+To quantify the scale of a theorem-aligned redesign, define the query-count
+expansion
+\[
+ \kappa_{\rm qry}
+ =
+ \frac{m c_{\rm req}+c_{\rm req}^{2}}
+      {m c_{\rm aud}+c_{\rm aud}^{2}},
+\]
+using the same $mc+c^2$ upper bound as \cref{thm:active-certified}. The median
+required landmark count is between $1.65\times10^3$ and $1.76\times10^3$
+across the five matrix sizes, compared with median audited counts between 16
+and 27. Moreover, $c_{\rm req}>m$ in 1,193 of 1,200 runs (99.4\%), showing
+that the finite-size constants and observed $\widehat\beta$ values remove the
+nominal subquadratic advantage for almost the entire present audit grid. This
+is why the theorem-level query complexity should be written as
+$\widetilde O(\beta^{-1}mr)$ rather than suppressing the
+$\beta^{-1}$ dependence.
+
+The archive also stores the operational landmark-block perturbation bound
+$E_W$ and the observed $r$th landmark-block eigenvalue
+$\widehat\sigma_r$. As a \emph{diagnostic only}, if the acquisition geometry
+is held fixed and the statistical certificate is extrapolated with the
+$\kappa^{-1/2}$ scaling implied by the finite evaluation-shot and calibration
+radii, the precision-only multiplier required for
+$E_W/\sqrt{\kappa}<\widehat\sigma_r$ is
+\[
+ \kappa_{\rm stab}
+ =
+ \left(\frac{E_W}{\widehat\sigma_r}\right)^2 .
+\]
+This quantity is infinite when the sampled block is rank-deficient
+($\widehat\sigma_r=0$). It is not an exact theorem firing point: changing the
+budget changes the robust LP, and increasing $c$ changes the landmark-block
+geometry. It is therefore reported only to show the scale of the second
+bottleneck after landmark acquisition.
+
+\begin{table}[t]
+\centering
+\caption{Budget-scaling diagnostic for CALF-U-Certified; $\kappa_{\rm qry}$ is the theorem-query upper-bound expansion and $\kappa_{\rm stab}$ is a geometry-held-fixed precision extrapolation, not a certified firing budget.}
+\label{tab:certificate-budget-scaling}
+\scriptsize
+\begin{tabular}{rrrrrr}
+\toprule
+$m$ & Median $c_{\rm aud}$ & Median $c_{\rm req}$ &
+Median $\kappa_{\rm qry}$ & Finite $\kappa_{\rm stab}$ runs &
+Median $\kappa_{\rm stab}$\\
+\midrule
+80  & 16.0 & 1690 & 1550 & 61.3\% & 248\\
+120 & 18.0 & 1720 & 1010 & 89.2\% & 1120\\
+180 & 24.0 & 1650 & 478  & 100.0\% & 2820\\
+270 & 25.5 & 1760 & 319  & 99.6\% & 3010\\
+405 & 27.0 & 1650 & 221  & 100.0\% & 3140\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The diagnostic therefore gives two distinct conclusions. First, the current
+frozen acquisition rule has \emph{no finite shot-only firing multiplier},
+because its landmark count never approaches the theorem-required count.
+Second, after a theorem-aligned landmark reallocation, the remaining
+finite-geometry runs still indicate precision multipliers ranging from
+hundreds to thousands at the median. An optimistic per-run lower planning
+scale, $\max\{\kappa_{\rm qry},\kappa_{\rm stab}\}$, has median finite values
+approximately $7.31\times10^2$, $1.93\times10^3$, $2.82\times10^3$,
+$3.04\times10^3$, and $3.14\times10^3$ for
+$m=80,120,180,270,405$, respectively. Because acquisition and precision
+consume the same total budget and interact through the resampled block, these
+values are lower planning diagnostics rather than guaranteed total-shot
+multipliers. A definitive firing curve requires rerunning the certified
+pipeline with $c$ increased according to the theorem and with the scalar
+certificates recomputed at each larger calibration/evaluation allocation.

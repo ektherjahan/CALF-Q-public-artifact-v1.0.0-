@@ -1,0 +1,17 @@
+{
+  "scope": "R1-B recovered matrix-audit runner validation environment; not the historical QPU execution environment",
+  "validation_date": "2026-08-28",
+  "python": "3.13.5",
+  "python_build": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "qiskit": null,
+  "qiskit_aer": null,
+  "qiskit_ibm_runtime": null,
+  "qiskit_status": "Not installed and not required by unified_fresh_audit.py; historical Qiskit/Qiskit Aer/Qiskit IBM Runtime patch versions remain unrecoverable from the archived files.",
+  "spotcheck_configuration": "m80_d3_n8_p0.03_rep0",
+  "spotcheck_result": "33/33 method-budget rows reproduced; 51/51 non-runtime fields matched exactly."
+}

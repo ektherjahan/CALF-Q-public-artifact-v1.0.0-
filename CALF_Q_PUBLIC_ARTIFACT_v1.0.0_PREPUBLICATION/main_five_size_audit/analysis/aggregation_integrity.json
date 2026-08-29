@@ -1,0 +1,31 @@
+{
+  "rows": 6660,
+  "base_configurations": 200,
+  "expected_base_configurations": 200,
+  "base_grid_complete": true,
+  "all_common_kernel_hashes": true,
+  "all_calf_u_w_shared": true,
+  "all_within_budget": true,
+  "calibration_rows": 1200,
+  "methods_present": [
+    "CALF-U",
+    "CALF-U-Certified",
+    "CALF-W",
+    "entrywise_uniform",
+    "pilot_rls_nystrom",
+    "uniform_nystrom"
+  ],
+  "expected_methods": [
+    "CALF-U",
+    "CALF-U-Certified",
+    "CALF-W",
+    "entrywise_uniform",
+    "pilot_rls_nystrom",
+    "uniform_nystrom"
+  ],
+  "all_expected_methods_present": true,
+  "nonfinite_completed_rel_spec": 0,
+  "duplicate_method_budget_rows": 0,
+  "raw_results_sha256": "251f77ad26eeb914e6e96004ca728287d1fd38b9b2cfdfba7be3e18ebdcbe628",
+  "calibration_results_sha256": "f86c7c17bd0b429edb007229b84bd33954a019f8dc85905cfc78b7b886d22c89"
+}

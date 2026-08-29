@@ -1,0 +1,13 @@
+{
+  "all_pass": true,
+  "checks": {
+    "five_sizes": true,
+    "five_reps_each_cell": true,
+    "five_empirical_methods": true,
+    "certified_separate": true,
+    "no_budget_overrun": true,
+    "calf_shared": true,
+    "ratio_medians_recompute": true,
+    "unique_budget_method": true
+  }
+}

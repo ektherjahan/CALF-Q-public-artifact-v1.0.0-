@@ -1,0 +1,8 @@
+{
+  "rows": 1200,
+  "all_c_below_required": true,
+  "c_fixed_within_config": true,
+  "required_c_exceeds_m_runs": 1193,
+  "anonymous_final_log_unresolved_flags": [],
+  "author_final_log_unresolved_flags": []
+}
